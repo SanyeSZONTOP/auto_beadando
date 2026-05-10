@@ -1,0 +1,111 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    color: #2980b9;
+}
+
+#carForm {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-left: 10px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.primary-btn {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #27ae60;
+}
+
+.secondary-btn {
+    background-color: #95a5a6;
+    color: white;
+}
+
+#carList {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.car-card {
+    background: white;
+    border-left: 5px solid #3498db;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.car-card h3 {
+    margin: 0 0 10px 0;
+    color: #34495e;
+}
+
+.btn-edit {
+    background-color: #3498db;
+    color: white;
+    font-size: 0.8em;
+}
+
+.btn-delete {
+    background-color: #e74c3c;
+    color: white;
+    font-size: 0.8em;
+}
+
+.card-buttons button {
+    margin-right: 5px;
+    margin-top: 10px;
+}
